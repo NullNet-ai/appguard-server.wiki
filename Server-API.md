@@ -43,6 +43,6 @@ Updates the application firewall for an AppGuard client.
 }
 ```
 
-Where `firewall` is a JSON-formatted string of the application firewall.
+Where `firewall` is a JSON-formatted string of the application firewall, as described [here](https://github.com/NullNet-ai/appguard-server/wiki/Application-Firewall-Definition).
 
 Responds with `200 OK` if the request has been processed successfully.
