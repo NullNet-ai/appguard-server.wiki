@@ -4,7 +4,7 @@ This page lists the requirements to be satisfied by the interface when defining 
 
 ### Requirements
 
-* A **firewall** is characterised by a **timeout** (an integer), a **default policy** (“allow” or “deny”), and an array of **expressions**
+* A **firewall** is characterised by a **timeout** (an integer), a **default policy** (“allow” or “deny”), a **cache** (true or false), and an array of **expressions**
 
 * Each **expression** includes a **policy** (“allow” or “deny”), and an array of **tokens**
 
